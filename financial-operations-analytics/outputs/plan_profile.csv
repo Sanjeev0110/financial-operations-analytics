@@ -1,0 +1,5 @@
+plan,customers,revenue,avg_value,churn_pct
+Enterprise,531,13739327.16,25874.44,12.81
+Business,1240,13661159.1,11017.06,12.26
+Professional,1444,6021945.11,4170.32,11.84
+Basic,1785,2411738.18,1351.11,14.85

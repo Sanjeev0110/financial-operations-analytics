@@ -1,0 +1,4 @@
+model,validation_auc
+Gradient Boosting,0.8127118147170918
+Random Forest,0.8121841102316036
+Logistic Regression,0.793825857519789
