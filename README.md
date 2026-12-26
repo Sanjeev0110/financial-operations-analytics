@@ -24,11 +24,11 @@ Full tables are in [outputs/RESULTS.md](outputs/RESULTS.md).
 
 ## Charts
 
-![Revenue forecast](outputs/figures/01_revenue_forecast.png)
-![Churn drivers](outputs/figures/02_churn_drivers.png)
-![Cohort retention](outputs/figures/03_cohort_retention.png)
-![RFM segments](outputs/figures/04_rfm_segments.png)
-![Revenue by plan](outputs/figures/05_revenue_by_plan.png)
+![Revenue forecast](financial-operations-analytics/outputs/figures/01_revenue_forecast.png)
+![Churn drivers](financial-operations-analytics/outputs/figures/02_churn_drivers.png)
+![Cohort retention](financial-operations-analytics/outputs/figures/03_cohort_retention.png)
+![RFM segments](financial-operations-analytics/outputs/figures/04_rfm_segments.png)
+![Revenue by plan](financial-operations-analytics/outputs/figures/05_revenue_by_plan.png)
 
 ## Method
 
